@@ -17789,7 +17789,7 @@
 			(uuid "67efded5-0ad8-44b4-8d02-27ecd4026e09")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18133,7 +18133,7 @@
 			(uuid "478e328b-1650-4dc9-a104-70435b6577e1")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18321,7 +18321,7 @@
 			(uuid "8487ef9f-fe8c-4a5b-9f65-6b5128c21468")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19445,7 +19445,7 @@
 			(uuid "56142844-bd6f-45d7-96da-84ef5ada159a")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19789,7 +19789,7 @@
 			(uuid "b499c340-207f-4469-b612-ea178711a3cf")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20133,7 +20133,7 @@
 			(uuid "36f75fa4-90e8-441d-b55d-96373ae0db9a")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20321,7 +20321,7 @@
 			(uuid "971bc9ba-d643-48b6-ad2e-b23804061b47")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20821,7 +20821,7 @@
 			(uuid "f3a4a5eb-1416-4f6a-89a7-2141ee35b581")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21633,7 +21633,7 @@
 			(uuid "a8c1b5de-ca4c-4286-9107-c8392caa27c9")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21977,7 +21977,7 @@
 			(uuid "a4312828-b4e7-4778-96ab-9da1de490d24")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22321,7 +22321,7 @@
 			(uuid "51dc1a36-75ee-4b73-bbf8-bed3fbf4a685")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22509,7 +22509,7 @@
 			(uuid "181ffa75-9fdd-4a8b-aba2-6f19977cdabf")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23165,7 +23165,7 @@
 			(uuid "51dda95f-6d6d-48ad-851d-b302ab1ad34e")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24275,7 +24275,7 @@
 			(uuid "466e17f2-1284-4a02-b6cf-7a03badf4604")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24463,7 +24463,7 @@
 			(uuid "18a1830b-aaeb-44ba-9a38-343b948e067e")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24963,7 +24963,7 @@
 			(uuid "28e6dfbd-f2fa-466a-a093-706ff9b2c9fe")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25307,7 +25307,7 @@
 			(uuid "5ba8b34f-2415-4d45-a7db-603db7ab18fd")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25651,7 +25651,7 @@
 			(uuid "c3e70d73-e6a3-4d78-8edd-0d192e787d76")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26151,7 +26151,7 @@
 			(uuid "bfeeb79f-6e6e-4111-abea-62831b02e3bf")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27119,7 +27119,7 @@
 			(uuid "6e102f16-4532-4fed-b551-88cd79bcfa6a")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27307,7 +27307,7 @@
 			(uuid "b823fb80-dd07-4e8a-9458-c2999d077865")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28119,7 +28119,7 @@
 			(uuid "fce99f9a-b50c-4001-a654-e9982d0ec30e")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28307,7 +28307,7 @@
 			(uuid "340fa899-10ad-4296-b230-c3e5dcea1061")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29275,7 +29275,7 @@
 			(uuid "59b47a83-740b-48c7-aacd-033214a82563")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29619,7 +29619,7 @@
 			(uuid "fd6a0918-fb3f-4ebb-94f2-9e32751f806d")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29807,7 +29807,7 @@
 			(uuid "71ab2d82-6f7c-4179-a1af-15ea6e56259b")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29995,7 +29995,7 @@
 			(uuid "ce14b7c6-4587-4e39-9aa0-7b3b2106fd56")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30807,7 +30807,7 @@
 			(uuid "7dbdba40-69ce-4522-ae8b-1acb3be87d97")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30995,7 +30995,7 @@
 			(uuid "b2257eed-602c-434d-b18e-cc38c477e69e")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31807,7 +31807,7 @@
 			(uuid "c7a21e99-3fde-4ff8-833b-518eacfd1fea")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32619,7 +32619,7 @@
 			(uuid "636e6ce1-03b9-49d7-a80f-483d2a5b9db7")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32807,7 +32807,7 @@
 			(uuid "d0bdfc4c-03ff-4b8b-8c8c-d5aab0e1e925")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32995,7 +32995,7 @@
 			(uuid "f5655fd4-5f44-4ed7-802d-a4fe82c915e5")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33807,7 +33807,7 @@
 			(uuid "49ab113d-d4c5-43d4-bcb5-f68e5bc82940")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34619,7 +34619,7 @@
 			(uuid "ba17b404-eb6d-42e3-8bfa-01f16db855b4")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34860,7 +34860,7 @@
 			(uuid "8f3bd81e-220e-43a0-bb11-c20d386c0221")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35204,7 +35204,7 @@
 			(uuid "7b9b131f-4949-40cd-86c2-9dcbdb233434")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35548,7 +35548,7 @@
 			(uuid "405befd8-7b6c-4bc8-b857-e816135ce255")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35736,7 +35736,7 @@
 			(uuid "6609ae72-0a98-4fc8-a29a-a0ea9bb0654d")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36603,7 +36603,7 @@
 			(uuid "bad1d7a1-08d5-4891-972e-568c688e28e9")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36791,7 +36791,7 @@
 			(uuid "f978de15-a745-4c86-bf71-78a67e94de58")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37447,7 +37447,7 @@
 			(uuid "cb3e4355-866a-4d07-9b5b-dc3d901e7e3f")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38727,7 +38727,7 @@
 			(uuid "26cb9b94-667d-4d98-b460-c3d18155d801")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39227,7 +39227,7 @@
 			(uuid "8c9b3a65-631d-43b2-aef3-4ecb979d7bcd")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39415,7 +39415,7 @@
 			(uuid "0bd5677a-1933-486f-8fdd-44aad898f3b3")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39915,7 +39915,7 @@
 			(uuid "01efcd0f-c18c-4791-ae96-0a49681d1bf9")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40103,7 +40103,7 @@
 			(uuid "e5387566-c477-43e7-bb95-bda9e9f734c0")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40603,7 +40603,7 @@
 			(uuid "4ef91a2b-0b94-4b85-b165-238c61d442f3")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41571,7 +41571,7 @@
 			(uuid "92e41fb6-1ce5-4001-a296-3d419f832847")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41915,7 +41915,7 @@
 			(uuid "12a86697-d6c4-4836-a682-8c8c568ebaad")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42259,7 +42259,7 @@
 			(uuid "a3dd1b45-c29f-4c86-8c0d-d945acc967c3")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42603,7 +42603,7 @@
 			(uuid "eefa70ba-64d1-4859-8d1e-640180e716e8")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45373,7 +45373,7 @@
 			(uuid "9269a208-bc3f-4914-912a-2d86b199795e")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46029,7 +46029,7 @@
 			(uuid "837cc682-8530-4f58-8214-afca00ed033b")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46373,7 +46373,7 @@
 			(uuid "60c69b60-b656-4f29-82c0-f3145106253d")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/SOIC-16_L9.9-W3.9-H1.8-LS6.0-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47029,7 +47029,7 @@
 			(uuid "38e8bb4a-731d-48e9-8271-cfcae85a702a")
 		)
 		(embedded_fonts no)
-		(model "moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.wrl"
+		(model "${KIPRJMOD}/../lib/moodboard.3dshapes/LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E.step"
 			(offset
 				(xyz 0 0 0)
 			)
