@@ -1,0 +1,13 @@
+(version 1)
+# SK6812MINI-E reverse mount: pads sit at the lens cutout by design (datasheet layout).
+(rule "LED pads at reverse-mount cutout"
+  (constraint edge_clearance (min 0.1mm))
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('D*')"))
+# JLCPCB: copper to board edge >= 0.2 mm
+(rule "outer edge"
+  (constraint edge_clearance (min 0.2mm))
+  (condition "A.Type == 'Track' || A.Type == 'Zone'"))
+# Track-to-pad 0.15 mm (JLCPCB 2-layer minimum is ~0.1 mm); net classes otherwise 0.18 mm.
+(rule "track to pad fine"
+  (constraint clearance (min 0.15mm))
+  (condition "A.Type == 'Track' && B.Type == 'Pad'"))

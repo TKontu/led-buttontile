@@ -1,0 +1,13 @@
+(footprint "PowerInject_SMD"
+	(version 20241229)
+	(generator "moodboard_gen")
+	(layer "F.Cu")
+	(descr "5 V / GND solder pads for direct power injection wires")
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(property "Reference" "J**" (at 0 -2.8 0) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))
+	(property "Value" "5V_INJECT" (at 0 2.8 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+	(fp_text user "+5V" (at -2.5 -2.2 0) (layer "F.SilkS") (effects (font (size 0.7 0.7) (thickness 0.12))))
+	(fp_text user "GND" (at 2.5 -2.2 0) (layer "F.SilkS") (effects (font (size 0.7 0.7) (thickness 0.12))))
+	(pad "1" smd roundrect (at -2.5 0) (size 3 2.5) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.15))
+	(pad "2" smd roundrect (at 2.5 0) (size 3 2.5) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.15))
+)

@@ -1,0 +1,6 @@
+services:
+  review-proxy-moodboard:
+    image: alpine/socat:latest
+    network_mode: host
+    restart: unless-stopped
+    command: TCP-LISTEN:8765,fork,reuseaddr TCP:${DEVBOX_IP:?set DEVBOX_IP}:8765

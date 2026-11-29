@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mood Board Tile</title>
+<style>
+  :root { --bg:#14171a; --panel:#1f2428; --fg:#e6e6e6; --muted:#9aa3ab; --accent:#4fb3a9; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:14px system-ui,sans-serif; }
+  #view { position:fixed; inset:0; }
+  #bar { position:fixed; top:12px; left:12px; right:12px; display:flex; flex-wrap:wrap; gap:6px; align-items:center;
+         background:color-mix(in srgb,var(--panel) 90%,transparent); padding:8px 10px; border-radius:8px; }
+  #bar h1 { font-size:15px; margin:0 10px 0 0; font-weight:600; }
+  button { background:#2c3338; color:var(--fg); border:1px solid #3a434a; border-radius:6px; padding:5px 10px; cursor:pointer; font:inherit; }
+  button:hover { border-color:var(--accent); }
+  button.on { background:var(--accent); color:#06201d; border-color:var(--accent); }
+  #status { color:var(--muted); margin-left:auto; }
+  #info { position:fixed; bottom:12px; left:12px; max-width:min(420px,calc(100% - 24px)); background:var(--panel);
+          padding:8px 10px; border-radius:8px; color:var(--muted); font-size:13px; }
+  #info b { color:var(--fg); }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="view"></div>
+<div id="bar">
+  <h1>Mood Board tile · rev A</h1>
+  <button data-v="top">Top (keys)</button>
+  <button data-v="bottom">Bottom (parts)</button>
+  <button data-v="iso">Iso</button>
+  <button id="parts" class="on">Components</button>
+  <button id="spin">Auto-rotate</button>
+  <span id="status">Loading model…</span>
+</div>
+<div id="info"><b>Drag</b> rotate · <b>right-drag</b> pan · <b>wheel</b> zoom · <b>double-click</b> focus point.
+  90×120 mm, 48 keys, all parts on the back. DRC: 0 errors, 0 unconnected.</div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+const el = document.getElementById("view"), status = document.getElementById("status");
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, logarithmicDepthBuffer:true }); }
+catch (e) {
+  // WebGL blocked (Firefox asks per site) or unavailable: show the static renders instead
+  document.getElementById("bar").querySelectorAll("button").forEach(b => b.remove());
+  status.innerHTML = "3D unavailable: WebGL is blocked. In Firefox, click the icon left of the address bar and allow WebGL for this site, then reload.";
+  document.getElementById("info").remove();
+  el.innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:80px 16px 16px;overflow:auto;height:100%;box-sizing:border-box">' +
+    '<figure style="margin:0"><img src="tile_top.jpg" style="max-width:min(480px,100%)"><figcaption>Top (keys)</figcaption></figure>' +
+    '<figure style="margin:0"><img src="tile_bottom.jpg" style="max-width:min(480px,100%)"><figcaption>Bottom (parts)</figcaption></figure></div>';
+  el.style.overflow = "auto";
+  throw e;
+}
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+el.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x14171a);
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x333333, 0.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.2); sun.position.set(1, 2, 3); scene.add(sun);
+const camera = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 1, 5000);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+let board, size = 150, center = new THREE.Vector3(), boardMeshes = [];
+function view(v) {
+  const d = size * 1.6;
+  const dir = { top: [0, 0.0001, -1], bottom: [0, 0.0001, 1], iso: [0.6, -0.8, -0.9] }[v];
+  camera.up.set(0, 1, 0);
+  camera.position.copy(center).add(new THREE.Vector3(...dir).normalize().multiplyScalar(d));
+  controls.target.copy(center); controls.update();
+  document.querySelectorAll("[data-v]").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+}
+document.querySelectorAll("[data-v]").forEach(b => b.onclick = () => view(b.dataset.v));
+document.getElementById("spin").onclick = e => {
+  controls.autoRotate = !controls.autoRotate; e.target.classList.toggle("on", controls.autoRotate);
+};
+document.getElementById("parts").onclick = e => {
+  const on = e.target.classList.toggle("on");
+  board.traverse(o => { if (o.isMesh && !boardMeshes.includes(o)) o.visible = on; });
+};
+renderer.domElement.addEventListener("dblclick", ev => {
+  const p = new THREE.Vector2(ev.clientX / innerWidth * 2 - 1, -ev.clientY / innerHeight * 2 + 1);
+  const r = new THREE.Raycaster(); r.setFromCamera(p, camera);
+  const hit = r.intersectObject(board, true).find(h => h.object.visible);
+  if (hit) { controls.target.copy(hit.point); controls.update(); }
+});
+
+function place(g) {
+  const b = g.scene;
+  b.scale.setScalar(1000);          // KiCad exports metres
+  b.rotation.x = -Math.PI / 2;
+  const meshes = [];
+  // components are nodes named by reference designator (C37, U12, ...); everything else is the board
+  b.traverse(o => {
+    if (!o.isMesh) return;
+    let n = o, part = false;
+    while (n) { if (/^[A-Z]{1,3}\d+$/.test(n.name)) part = true; n = n.parent; }
+    if (!part) meshes.push(o);
+    else o.visible = document.getElementById("parts").classList.contains("on");
+  });
+  if (board) scene.remove(board);
+  board = b; boardMeshes = meshes; scene.add(b);
+  const box = new THREE.Box3().setFromObject(b);
+  box.getCenter(center); size = box.getSize(new THREE.Vector3()).length();
+}
+const loader = new GLTFLoader();
+// light model (no copper, ~0.1 MB) first, then the full copper model (~4.5 MB gzipped)
+loader.load("tile_lite.glb", g => {
+  place(g); view("top");
+  status.textContent = "Loading copper detail…";
+  loader.load("tile.glb", g2 => { place(g2); status.textContent = ""; },
+    x => { status.textContent = `Loading copper detail… ${(x.loaded / 1e6).toFixed(1)} MB`; },
+    err => { status.textContent = "Copper detail failed: " + err.message; });
+}, null, err => { status.textContent = "Model failed to load: " + err.message; });
+
+addEventListener("resize", () => {
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

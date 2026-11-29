@@ -1,0 +1,45 @@
+# KiCad — editor locks and per-user local state
+*.lck
+~*.lck
+*.kicad_prl
+
+# KiCad — auto-generated caches and backups
+*-backups/
+fp-info-cache
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+_autosave-*
+*.000
+*.bak
+
+# KiCad — netlist / intermediate outputs
+*.net
+*.xml
+*.cmp
+*.drc
+*.erc
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# KiCad local history (embedded git repo)
+.history/
+
+# Routing intermediates (Freerouting DSN/SES, DRC reports, logs)
+*.dsn
+*.ses
+*.rpt
+hardware/tile/route/*.kicad_pcb
+hardware/tile/route/log.txt
+
+# 3D review page: model files are regenerated from tile.kicad_pcb (see hardware/review/README.md)
+hardware/review/*.glb
+hardware/review/*.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
