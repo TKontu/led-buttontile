@@ -43,7 +43,8 @@ MARGIN, TOP_WALL, LID_T = 9.0, 2.0, 3.0
 ALIGN_INSET = 2.5                  # alignment pin centre from the mold edge
 ALIGN_D, ALIGN_H, ALIGN_CLR = 3.0, 3.5, 0.3
 OVERFLOW_D = 2.5
-CUP_VENT_D, CUP_VENT_R = 1.0, 5.2  # vent at two opposite pocket corners (top of the inverted cup when pressing)
+CUP_VENT_D, CUP_VENT_R = 1.0, 5.2  # vents at all four pocket corners (top of the inverted cup with the lid on top)
+EDGE_VENT_D, EDGE_VENT_IN = 1.5, 1.0   # perimeter vents at every key-gap line, centre this far inside the sheet edge
 PORT_XY = (0.0, 0.0)               # fill port at the centre key-gap corner (shortest flow through the web)
 PORT_TOP_D, PORT_BOT_D, PORT_H, PORT_HOLE_D, PORT_BOSS_D = 7.0, 3.5, 8.0, 2.5, 12.0   # taper fits Luer and catheter tips
 SPILL_LAND, SPILL_W, SPILL_D = 1.0, 2.5, 1.5   # spill groove in the base underside around the sheet
@@ -63,7 +64,7 @@ def lid_key():
     hinge = hinge.cut(rsq(POCKET, POCKET_R, FACE_Z, HINGE_Z))
     core = (cq.Workplane("XY").workplane(offset=FACE_Z - 0.01).circle(CORE_D / 2)
             .extrude(CORE_TOP - FACE_Z + 0.01).faces(">Z").edges().fillet(CORE_FIL))
-    ped = ring(RING_ID + 2 * LIP, RING_OD - 2 * LIP, FACE_Z - 0.01, PED_H + 0.01)
+    ped = ring(CORE_D - 0.2, RING_OD - 2 * LIP, FACE_Z - 0.01, PED_H + 0.01)   # outer lip only; inner slot would trap air
     return hinge.union(core).union(ped)
 
 def ring_insert():
@@ -137,9 +138,16 @@ def build():
     for i in range(COLS):
         for j in range(ROWS):
             kx, ky = key_xy(i, j)
-            for sx in (-1, 1):
-                lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 1).center(kx + sx * d, ky + sx * d)
+            for sx, sy in ((-1, -1), (-1, 1), (1, -1), (1, 1)):
+                lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 1).center(kx + sx * d, ky + sy * d)
                               .circle(CUP_VENT_D / 2).extrude(LID_T + 1 + FACE_Z + 0.01))
+    # perimeter vents: ends of every web strip and the bands outside the outer rows/columns
+    ex, ey = SHEET_W / 2 - EDGE_VENT_IN, SHEET_H / 2 - EDGE_VENT_IN
+    gx = [key_xy(i, 0)[0] - PITCH / 2 for i in range(1, COLS)] + [-ex, ex]
+    gy = [key_xy(0, j)[1] + PITCH / 2 for j in range(1, ROWS)] + [-ey, ey]
+    pts = {(x, y) for x in gx for y in (-ey, ey)} | {(x, y) for x in (-ex, ex) for y in gy}
+    for x, y in pts:
+        lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 1).center(x, y).circle(EDGE_VENT_D / 2).extrude(LID_T + 1.01))
     return sil, base, lid, rings
 
 if __name__ == "__main__":

@@ -44,3 +44,4 @@ __pycache__/
 *.pyc
 .venv/
 mechanical/molds/out/tile_keypad_silicone.step
+mechanical/molds/out/_*.stl

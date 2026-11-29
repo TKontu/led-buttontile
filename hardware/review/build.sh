@@ -10,4 +10,5 @@ for s in top bottom; do
   kicad-cli pcb render --side $s -w 1600 -h 2000 -o ../renders/tile_$s.png "$PCB"
   python3 -c "from PIL import Image; im=Image.open('../renders/tile_$s.png').convert('RGB'); im.thumbnail((1000,1250)); im.save('tile_$s.jpg', quality=85)"
 done
-gzip -9kf tile.glb tile_lite.glb index.html
+gzip -9kf tile.glb tile_lite.glb index.html mold.html
+# mold model: (cd ../../mechanical/molds && python3 tile_mold.py && python3 review_glb.py)
