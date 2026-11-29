@@ -39,9 +39,15 @@ SCREW_D = 2.6
 PIN_D, PIN_L = 1.3, 1.2            # silicone pins into the 1.5 mm PCB holes
 
 # ---- mold body ----
-MARGIN, TOP_WALL, LID_T = 7.0, 2.0, 3.0
+MARGIN, TOP_WALL, LID_T = 9.0, 2.0, 3.0
+ALIGN_INSET = 2.5                  # alignment pin centre from the mold edge
 ALIGN_D, ALIGN_H, ALIGN_CLR = 3.0, 3.5, 0.3
-OVERFLOW_D = 1.5
+OVERFLOW_D = 2.5
+CUP_VENT_D, CUP_VENT_R = 1.0, 5.2  # vent at two opposite pocket corners (top of the inverted cup when pressing)
+PORT_XY = (0.0, 0.0)               # fill port at the centre key-gap corner (shortest flow through the web)
+PORT_TOP_D, PORT_BOT_D, PORT_H, PORT_HOLE_D, PORT_BOSS_D = 7.0, 3.5, 8.0, 2.5, 12.0   # taper fits Luer and catheter tips
+SPILL_LAND, SPILL_W, SPILL_D = 1.0, 2.5, 1.5   # spill groove in the base underside around the sheet
+SPILL_EXIT_W, SPILL_EXIT_D = 3.0, 1.0          # exits from the groove to the mold edge, mid each side
 MOLD_W, MOLD_H = SHEET_W + 2 * MARGIN, SHEET_H + 2 * MARGIN
 BASE_TOP = WEB + CAP_H + TOP_WALL
 
@@ -94,9 +100,17 @@ def build():
         sil = sil.union(cq.Workplane("XY").workplane(offset=-PIN_L).center(x, y).circle(PIN_D / 2).extrude(PIN_L + 0.01))
     rings = pattern(ring_insert())
 
-    align = [(sx * (MOLD_W / 2 - MARGIN / 2), sy * (MOLD_H / 2 - MARGIN / 2)) for sx in (-1, 1) for sy in (-1, 1)]
+    align = [(sx * (MOLD_W / 2 - ALIGN_INSET - ALIGN_D / 2), sy * (MOLD_H / 2 - ALIGN_INSET - ALIGN_D / 2)) for sx in (-1, 1) for sy in (-1, 1)]
     base = cq.Workplane("XY").box(MOLD_W, MOLD_H, BASE_TOP, centered=(True, True, False))
     base = base.cut(sil).cut(feats).cut(rings)
+    # spill groove: excess squeezes over the narrow land into the groove and out at the exits
+    gi_w, gi_h = SHEET_W + 2 * SPILL_LAND, SHEET_H + 2 * SPILL_LAND
+    groove = (cq.Workplane("XY").rect(gi_w + 2 * SPILL_W, gi_h + 2 * SPILL_W).extrude(SPILL_D)
+              .cut(cq.Workplane("XY").rect(gi_w, gi_h).extrude(SPILL_D)))
+    groove = groove.union(cq.Workplane("XY").rect(MOLD_W + 2, SPILL_EXIT_W).extrude(SPILL_EXIT_D))
+    groove = groove.union(cq.Workplane("XY").rect(SPILL_EXIT_W, MOLD_H + 2).extrude(SPILL_EXIT_D))
+    groove = groove.cut(cq.Workplane("XY").rect(gi_w, gi_h).extrude(SPILL_D))
+    base = base.cut(groove)
     for x, y in align:
         base = base.cut(cq.Workplane("XY").center(x, y).circle(ALIGN_D / 2 + ALIGN_CLR / 2).extrude(ALIGN_H + 0.5))
 
@@ -104,14 +118,28 @@ def build():
     for x, y in align:
         lid = lid.union(cq.Workplane("XY").center(x, y).circle(ALIGN_D / 2).extrude(ALIGN_H))
     for x, y in LOCATING:
-        lid = lid.cut(cq.Workplane("XY").workplane(offset=-PIN_L).center(x, y).circle(PIN_D / 2).extrude(PIN_L))
+        lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 1).center(x, y).circle(PIN_D / 2).extrude(LID_T + 1))   # through: no trapped air
     # overflow holes at the free key-gap corners (excess silicone escapes when the lid is pressed down)
     taken = SCREW_HOLES + LOCATING
     for i in range(1, COLS):
         for j in range(1, ROWS):
             x, y = key_xy(i, j)[0] - PITCH / 2, key_xy(i, j)[1] + PITCH / 2
-            if min((x - a) ** 2 + (y - b) ** 2 for a, b in taken) > 1:
+            if min((x - a) ** 2 + (y - b) ** 2 for a, b in taken + [PORT_XY]) > 1:
                 lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 1).center(x, y).circle(OVERFLOW_D / 2).extrude(LID_T + 3))
+    # syringe fill port: boss on the lid's outer face with a tapered socket, then a hole into the web
+    px, py = PORT_XY
+    lid = lid.union(cq.Workplane("XY").workplane(offset=-LID_T - PORT_H).center(px, py).circle(PORT_BOSS_D / 2).extrude(PORT_H))
+    taper = cq.Solid.makeCone(PORT_TOP_D / 2, PORT_BOT_D / 2, PORT_H, cq.Vector(px, py, -LID_T - PORT_H - 0.01))
+    lid = lid.cut(cq.Workplane("XY").add(taper))
+    lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 0.5).center(px, py).circle(PORT_HOLE_D / 2).extrude(LID_T + 0.51))
+    # cup vents: two opposite pocket corners per key, through the lid to the plunger face
+    d = CUP_VENT_R / 2 ** 0.5
+    for i in range(COLS):
+        for j in range(ROWS):
+            kx, ky = key_xy(i, j)
+            for sx in (-1, 1):
+                lid = lid.cut(cq.Workplane("XY").workplane(offset=-LID_T - 1).center(kx + sx * d, ky + sx * d)
+                              .circle(CUP_VENT_D / 2).extrude(LID_T + 1 + FACE_Z + 0.01))
     return sil, base, lid, rings
 
 if __name__ == "__main__":
