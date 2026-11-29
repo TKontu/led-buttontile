@@ -84,7 +84,7 @@ class Sheet:
             self.libs[lib_id] = sym; self.pins[lib_id] = pins
         return self.pins[lib_id]
 
-    def symbol(self, lib_id, ref, value, x, y, fp="", lcsc="", nets=None, dnp=False, hide_ref=False):
+    def symbol(self, lib_id, ref, value, x, y, fp="", lcsc="", nets=None, dnp=False, hide_ref=False, in_bom=None):
         """Place a symbol; nets maps pin number -> net name (label at pin end)."""
         pins = self.use(lib_id)
         x, y = grid(x), grid(y)
@@ -93,7 +93,7 @@ class Sheet:
                  ("Footprint", fp, 0, 0), ("Datasheet", "", 0, 0)]
         if lcsc: props.append(("LCSC", lcsc, 0, 0))
         s = ["symbol", ["lib_id", q(lib_id)], ["at", f"{x:g}", f"{y:g}", "0"], ["unit", "1"],
-             ["exclude_from_sim", "no"], ["in_bom", "no" if dnp else "yes"],
+             ["exclude_from_sim", "no"], ["in_bom", "no" if (dnp or in_bom is False) else "yes"],
              ["on_board", "yes"], ["dnp", "yes" if dnp else "no"], ["uuid", q(u)]]
         for i, (k, v, dx, dy) in enumerate(props):
             hidden = i >= 2 or (hide_ref and i == 0)
@@ -232,7 +232,7 @@ def build_keys():
             k = c * ROWS + r + 1
             sh.symbol("Device:R", f"R{k}", "10k", x, y, FP_R, LCSC_10K, {"1": "+3V3", "2": key_net(c, r)})
             sh.symbol("Switch:SW_Push", f"SW{k}", f"C{c+1}R{r+1}", x + 25, y, FP_KEY, "",
-                      {"1": key_net(c, r), "2": "GND"})
+                      {"1": key_net(c, r), "2": "GND"}, in_bom=False)
     return sh
 
 # ------------------------------------------------------------------ root sheet

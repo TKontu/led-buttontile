@@ -44473,7 +44473,7 @@
 			)
 		)
 	)
-	(footprint "PowerInject_THT"
+	(footprint "moodboard:PowerInject_THT"
 		(layer "B.Cu")
 		(uuid "e31aa3c9-7341-4c4a-be27-a9fc27d24a4c")
 		(at 128.544999 146.545 -45)
@@ -44528,7 +44528,7 @@
 			)
 		)
 		(path "/6ef7b1af-c32f-5ec2-9c0a-07f0aa0558b1")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files exclude_from_bom dnp)
 		(fp_text user "GND"
 			(at 2.54 -2.4 135)
 			(layer "B.SilkS")
