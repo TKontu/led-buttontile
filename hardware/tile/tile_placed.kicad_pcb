@@ -199,7 +199,7 @@
 		(layer "F.Cu")
 		(uuid "013b143c-315e-4005-bdef-159963956826")
 		(at 152.5 107.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW25"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -645,7 +645,7 @@
 		(layer "F.Cu")
 		(uuid "0a972165-455f-4eef-b81c-35ba81622f86")
 		(at 107.5 152.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW4"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -996,7 +996,7 @@
 		(layer "F.Cu")
 		(uuid "0de98205-ae45-40ff-872e-a486940d2295")
 		(at 107.5 167.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW5"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -1347,7 +1347,7 @@
 		(layer "F.Cu")
 		(uuid "0e29f6cc-ffbe-4ff0-901b-db3cc9157b2d")
 		(at 182.5 197.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW47"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -1698,7 +1698,7 @@
 		(layer "F.Cu")
 		(uuid "10f46bdc-9453-475e-97ef-92eac8706e84")
 		(at 167.5 182.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW38"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -2049,7 +2049,7 @@
 		(layer "F.Cu")
 		(uuid "12c1cb37-1af7-4d4c-82d7-621346c2556a")
 		(at 152.5 182.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW30"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -2400,7 +2400,7 @@
 		(layer "F.Cu")
 		(uuid "18ce2c19-2c5f-46c4-940f-bef75abf7e86")
 		(at 152.5 152.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW28"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -2751,7 +2751,7 @@
 		(layer "F.Cu")
 		(uuid "1989d462-0b1b-4808-be92-03a87ac083d1")
 		(at 137.5 122.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW18"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -3102,7 +3102,7 @@
 		(layer "F.Cu")
 		(uuid "1c7f4ac3-08d6-4d43-9d3a-54dd32e837c7")
 		(at 167.5 152.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW36"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -3453,7 +3453,7 @@
 		(layer "F.Cu")
 		(uuid "1fc73c51-a336-47fa-b7a0-a7c6ff8ba18f")
 		(at 152.5 167.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW29"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -3899,7 +3899,7 @@
 		(layer "F.Cu")
 		(uuid "27e6011c-23f7-4fca-bb21-6fd1af3b3ad3")
 		(at 107.5 107.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW1"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -4250,7 +4250,7 @@
 		(layer "F.Cu")
 		(uuid "2a062253-061f-4b82-a34f-2a276762fc40")
 		(at 122.5 197.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW15"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -4601,7 +4601,7 @@
 		(layer "F.Cu")
 		(uuid "2ea8ea68-bcb5-4de6-ac6d-feb30fd52b69")
 		(at 107.5 182.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW6"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -4952,7 +4952,7 @@
 		(layer "F.Cu")
 		(uuid "2fac5a1d-8a65-43b8-a678-b134b6134a5d")
 		(at 137.5 107.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW17"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -5303,7 +5303,7 @@
 		(layer "F.Cu")
 		(uuid "3007e89f-2260-4873-8da6-3458ca407cf1")
 		(at 167.5 122.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW34"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -5654,7 +5654,7 @@
 		(layer "F.Cu")
 		(uuid "31c21914-1418-4ac8-bd41-c747ba546d36")
 		(at 167.5 107.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW33"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -6005,7 +6005,7 @@
 		(layer "F.Cu")
 		(uuid "3955cba8-357d-4069-933a-c8911a43f217")
 		(at 167.5 197.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW39"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -6356,7 +6356,7 @@
 		(layer "F.Cu")
 		(uuid "3a9435e7-cc65-4a7e-8986-3b059861d4f4")
 		(at 137.5 197.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW23"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -6707,7 +6707,7 @@
 		(layer "F.Cu")
 		(uuid "3b678833-7d7a-4af5-b3d5-d89c1a339abe")
 		(at 152.5 212.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW32"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -7058,7 +7058,7 @@
 		(layer "F.Cu")
 		(uuid "527956e3-3685-46bb-97a6-69489e02840b")
 		(at 167.5 167.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW37"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -7409,7 +7409,7 @@
 		(layer "F.Cu")
 		(uuid "55709cc5-1876-4988-9ec0-2bfb71ac6142")
 		(at 122.5 167.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW13"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -7855,7 +7855,7 @@
 		(layer "F.Cu")
 		(uuid "6be48644-a15a-495b-b894-6f93a5b4a9b3")
 		(at 107.5 122.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW2"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -8206,7 +8206,7 @@
 		(layer "F.Cu")
 		(uuid "6c7bf5ff-c87b-4327-8dca-45a7e84e6fe8")
 		(at 107.5 212.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW8"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -8557,7 +8557,7 @@
 		(layer "F.Cu")
 		(uuid "76943b4b-d8a1-4588-9383-47ee2aca2613")
 		(at 182.5 137.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW43"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -8908,7 +8908,7 @@
 		(layer "F.Cu")
 		(uuid "7a4d3e9c-8323-4db6-9f83-9150738def2f")
 		(at 167.5 212.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW40"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -9354,7 +9354,7 @@
 		(layer "F.Cu")
 		(uuid "8044e65c-26a9-4e25-94b1-89ca51c07391")
 		(at 182.5 107.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW41"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -9705,7 +9705,7 @@
 		(layer "F.Cu")
 		(uuid "88cd14f8-19a2-46a1-98c5-72cf477e1a53")
 		(at 137.5 152.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW20"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -10056,7 +10056,7 @@
 		(layer "F.Cu")
 		(uuid "8f86f83b-6c9e-47ec-92b2-3bca9f165674")
 		(at 182.5 167.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW45"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -10407,7 +10407,7 @@
 		(layer "F.Cu")
 		(uuid "925f135c-ee1e-4510-8d0d-494b4e3d721e")
 		(at 182.5 122.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW42"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -10758,7 +10758,7 @@
 		(layer "F.Cu")
 		(uuid "a5c4e240-8c07-46f5-af7a-c80764f4c5d6")
 		(at 152.5 122.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW26"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -11109,7 +11109,7 @@
 		(layer "F.Cu")
 		(uuid "b12ddba7-b7b0-4995-9a80-d91a02c90d29")
 		(at 122.5 152.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW12"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -11460,7 +11460,7 @@
 		(layer "F.Cu")
 		(uuid "b2578d4e-370f-4816-9f14-2afbc6b3cc75")
 		(at 182.5 152.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW44"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -11811,7 +11811,7 @@
 		(layer "F.Cu")
 		(uuid "b4083101-2c4c-4ca5-97eb-7ce96f011383")
 		(at 152.5 137.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW27"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -12162,7 +12162,7 @@
 		(layer "F.Cu")
 		(uuid "b723f33a-a687-40e3-b415-9fd181491fc6")
 		(at 122.5 107.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW9"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -12703,7 +12703,7 @@
 		(layer "F.Cu")
 		(uuid "bde7f41d-13df-4d98-bfb1-f52bac792980")
 		(at 182.5 182.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW46"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -13054,7 +13054,7 @@
 		(layer "F.Cu")
 		(uuid "c1f6c406-f941-40df-a2e2-c5dec66a7e4b")
 		(at 107.5 197.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW7"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -13405,7 +13405,7 @@
 		(layer "F.Cu")
 		(uuid "cbb1b2c7-9ad3-4312-942e-22ba8fbcbdf7")
 		(at 137.5 182.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW22"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -13756,7 +13756,7 @@
 		(layer "F.Cu")
 		(uuid "cbe69ae7-3ff1-4c49-81bc-4c40dca61c60")
 		(at 122.5 212.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW16"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -14107,7 +14107,7 @@
 		(layer "F.Cu")
 		(uuid "d30c0241-b9bc-45a3-ae10-c77da59cb069")
 		(at 137.5 212.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW24"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -14458,7 +14458,7 @@
 		(layer "F.Cu")
 		(uuid "d67899f1-1d09-490c-b6a9-6512bd86c633")
 		(at 122.5 182.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW14"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -14809,7 +14809,7 @@
 		(layer "F.Cu")
 		(uuid "d75e7eb4-096e-429b-b4d8-6f7157dd7bb4")
 		(at 152.5 197.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW31"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -15160,7 +15160,7 @@
 		(layer "F.Cu")
 		(uuid "e1e6cb24-7cca-4af5-9dfc-c9f134c63c8c")
 		(at 137.5 137.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW19"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -15511,7 +15511,7 @@
 		(layer "F.Cu")
 		(uuid "e30151db-aa35-4e3b-8759-1c1141c4d71f")
 		(at 122.5 137.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW11"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -15862,7 +15862,7 @@
 		(layer "F.Cu")
 		(uuid "e3c36cbe-d03a-4ac2-87be-7dff50b2c00f")
 		(at 107.5 137.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW3"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -16213,7 +16213,7 @@
 		(layer "F.Cu")
 		(uuid "e400c00c-18bd-408a-a4c1-f6fc986448a3")
 		(at 137.5 167.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW21"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -16564,7 +16564,7 @@
 		(layer "F.Cu")
 		(uuid "eb95da22-5343-4010-af4f-5169052e37ae")
 		(at 167.5 137.5 45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW35"
 			(at 0 -6.8 45)
 			(layer "F.SilkS")
@@ -16915,7 +16915,7 @@
 		(layer "F.Cu")
 		(uuid "ef50ee9b-09d5-4979-96d9-9285954a47b5")
 		(at 182.5 212.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW48"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")
@@ -17266,7 +17266,7 @@
 		(layer "F.Cu")
 		(uuid "fd861cc6-82f9-403c-bdfc-d140554a0d54")
 		(at 122.5 122.5 -45)
-		(descr "Interdigitated ring contact for carbon-silicone ring, Trellis geometry x1.08. LED hole in centre (from LED footprint).")
+		(descr "Interdigitated ring contact for carbon-silicone ring, Derived from Adafruit Trellis pad geometry (Adafruit Industries, GPL v2), scaled x1.08. LED hole in centre (from LED footprint).")
 		(property "Reference" "SW10"
 			(at 0 -6.8 315)
 			(layer "F.SilkS")

@@ -65,5 +65,6 @@ Not affiliated with or endorsed by Simone Giertz, Yetch or Adafruit.
 
 ## Licence
 
-Hardware (schematics, layout, generators, Gerbers, mechanical files): **[CERN-OHL-S-2.0](LICENCE)** — strongly reciprocal.
+Hardware (schematics, layout, generators, Gerbers, mechanical files): **[GPL v2](LICENCE)**, matching the Adafruit Trellis files the key contact footprint is derived from.
+Copyright (C) Adafruit Industries for the original Trellis pad geometry; modifications and the rest of the design by the project author.
 Documentation (this README, architecture, images): **[CC-BY-4.0](LICENSE-docs)**.
