@@ -173,6 +173,12 @@ python3 hardware/gen/route_tile_pcb.py   # Freerouting + GND pours + stitching +
 
 **Disc prep:** punch with a sharp hollow punch, wipe with IPA, scuff the back face lightly, and don't touch the faces.
 
+**Air release:** a pressed dome must vent, or keys feel spongy and return slowly by suction. No extra PCB holes (the comb copper and routing leave no room):
+- Each LED window leaks to the back: ~0.1 mm gap around the LED, ~1.2 mm² per key.
+- Vent channels in the web underside, 0.5–1.0 mm wide × 0.3–0.5 mm deep, linking all key cavities, with at least one exit at the web edge per row.
+- The back of the panel needs an air path too (gaps between back plate and frame), since the LED gaps vent into it.
+- Test on the first tile: a fast press must spring back at once. If not, widen the channels in the mold.
+
 ### Molds
 
 - FDM-printed (PETG/PLA). **No resin prints**, since they can stop platinum silicone curing. The same goes for sulfur clays.
@@ -181,6 +187,7 @@ python3 hardware/gen/route_tile_pcb.py   # Freerouting + GND pours + stitching +
 ### Light bleed control
 
 - A black 3D-printed front grid clamps the silicone web between every key against the PCB.
+- Grid ribs must not seal the vent channels: run channels under small notches in the ribs (~1.5 mm wide).
 - Fallback if bleed is still visible: two-stage casting, with translucent key tops and black pigmented web.
 
 ### Frame
