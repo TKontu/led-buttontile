@@ -29,7 +29,7 @@ No separate coupon: even a small assembled run repeats the Standard PCBA fees (~
 - [x] Light sensor (VEML7700) + brightness pot added to the controller plan
 - [x] Silkscreen polarity marks (LED pin 1, J1/J2 IN/OUT + pin 1, J3 +5V/GND, TOP)
 - [x] J3 through-hole power injection (hand-soldered); J1/J2 JST-GH fitted by JLC
-- [ ] Licence: redraw the Trellis-derived KeyComb footprint (GPL v2) before ordering, or accept
+- [x] Licence: hardware relicensed GPL v2 to match the Trellis-derived KeyComb footprint, Adafruit attributed
 - [ ] JLC checks: placement preview rotations (LEDs, J1/J2, 74HC165, U1/U2), stock (480 LEDs, 20 JST-GH, 60 × 74HC165D), ENIG, mask colour
 - [ ] Order 10 tiles, Standard PCBA, single side, ENIG, all in one batch
 
